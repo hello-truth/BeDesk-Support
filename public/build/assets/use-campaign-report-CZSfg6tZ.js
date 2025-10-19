@@ -1,0 +1,2 @@
+import{X as s,o as n,k as i}from"./client-C9Cv4Kve.js";import{u as p}from"./use-required-params-C6nfQnAZ.js";function c(t,r){const{campaignId:e}=p(["campaignId"]),a={startDate:t.start.toAbsoluteString(),endDate:t.end.toAbsoluteString(),timezone:t.start.timeZone,country:r};return s({queryKey:["campaigns",`${e}`,"report",a],placeholderData:n,queryFn:()=>i.get(`lc/campaigns/${e}/report`,{params:a}).then(o=>o.data)})}export{c as u};
+//# sourceMappingURL=use-campaign-report-CZSfg6tZ.js.map

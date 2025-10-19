@@ -1,0 +1,2 @@
+import{j as e,Q as i}from"./client-C9Cv4Kve.js";import{u as n}from"./use-compact-agents-C5Qn9JQM.js";import{O as r}from"./online-status-circle-CtMVivFn.js";function l({user:t,size:a,className:s}){return e.jsx(i,{label:t.name,src:t.image,fallback:"initials",circle:!0,size:a,className:s})}function u({showAwayIcon:t,...a}){const s=n(a.user.id);return e.jsxs("div",{className:"relative",children:[e.jsx(l,{...a}),e.jsx(r,{isOnline:s,showAwayIcon:t,className:"absolute -left-2 -top-2"})]})}export{u as A,l as a};
+//# sourceMappingURL=agent-avatar-D7YZK1Py.js.map

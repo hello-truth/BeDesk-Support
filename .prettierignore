@@ -1,0 +1,3 @@
+**/routes/*.php
+resources/demo/demo-article-body.html
+*.min.css

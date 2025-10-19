@@ -1,0 +1,2 @@
+import{r as t,j as e,p as i}from"./client-C9Cv4Kve.js";function d({children:l,className:n}){const r=t.Children.toArray(l);return e.jsx("div",{className:i("flex items-center gap-4 overflow-hidden",n),children:r.map((a,s)=>e.jsxs(t.Fragment,{children:[e.jsx("div",{children:a}),s<r.length-1?e.jsx("div",{children:"•"}):null]},s))})}export{d as B};
+//# sourceMappingURL=bullet-seprated-items-RKNMhhb_.js.map

@@ -1,0 +1,2 @@
+import{u as a}from"./file-upload-provider-B7HBZVoR.js";import{r as u,t as l}from"./client-C9Cv4Kve.js";function i({onSuccess:e}){const o=u.useRef(e);o.current=e;const s=a(r=>r.uploadMultiple);return u.useCallback(r=>{s(r,{restrictions:{maxFileSize:20*1024*1024},onSuccess:t=>{o.current(t)},onError:t=>{t&&l.danger(t)}})},[s])}export{i as u};
+//# sourceMappingURL=use-upload-attachments-D9runISF.js.map

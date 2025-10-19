@@ -1,0 +1,2 @@
+import{Z as m,j as l,$ as d}from"./client-C9Cv4Kve.js";import{C as p}from"./chip-field-BTlLx9Ys.js";function x({children:r,...o}){const{field:{onChange:s,onBlur:a,value:n=[],ref:t},fieldState:{invalid:i,error:e}}=m({name:o.name}),f={onChange:s,onBlur:a,value:n,invalid:i,errorMessage:e==null?void 0:e.message};return l.jsx(p,{ref:t,...d(f,o),children:r})}export{x as F};
+//# sourceMappingURL=form-chip-field-D1s7xxpy.js.map
